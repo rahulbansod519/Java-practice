@@ -12,16 +12,6 @@
 
 ---
 
-### How we will proceed:
-1. I will provide problems in **batches of 5**.
-2. Each problem will follow this strict format:
-   * **The Concept:** A deep dive into the "Why."
-   * **The Problem:** A clear task.
-   * **The Solution:** Clean, industry-standard code.
-   * **Complexity Analysis:** Time and Space complexity (essential for interviews).
-
----
-
 # Phase 1: The Foundation (Problems 1–5)
 
 ### Problem 1: The Basic Arithmetic & Type Casting
