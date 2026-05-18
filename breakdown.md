@@ -1,6 +1,3 @@
-Since 50 problems is a massive amount of content for a single message, we cannot do them all at once. If I did, the quality of explanations would drop, and the code would be truncated.
-
-To ensure you actually **master** Java, we will follow a **Structured Roadmap**. I have divided the 50 problems into 6 progressive levels.
 
 ### The Master Plan: 50 Problems Roadmap
 
